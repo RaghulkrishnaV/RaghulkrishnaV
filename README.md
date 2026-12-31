@@ -1,6 +1,6 @@
 ### Hi, I'm Raghul
 
-ECE undergraduate at **VIT Vellore** (CGPA 8.38). I like building whole systems: embedded firmware and edge ML, FPGA and VLSI design, simulators, and cloud IoT pipelines.
+ECE undergraduate at **VIT Vellore** (CGPA 8.50). I like building whole systems: embedded firmware and edge ML, FPGA and VLSI design, simulators, and cloud IoT pipelines.
 
 **Projects**
 
